@@ -1,5 +1,5 @@
 # A Latent Markov Analysis of US Religiopolitical Sorting, 2016-2024
-A private repository for appendices, code, and other relevant data for my working paper, "A Latent Markov Analysis of US Religiopolitical Sorting, 2016-2024" (LMAUSRS).
+A repository for appendices and code for my working paper, "A Latent Markov Analysis of US Religiopolitical Sorting, 2016-2024" (LMAUSRS).
 ## Appendices
 The following appendices have been uploaded for reference: <br>
 + [Appendix A](https://github.com/johnsannicolas/LMAUSRS/blob/main/Appendices/LMAUSRS_Appx-A_Codebook.pdf): Variable Codebook <br>
